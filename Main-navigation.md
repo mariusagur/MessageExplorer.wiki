@@ -1,5 +1,5 @@
 The main navigation is where the magic happens. Here you can browse through entities and messages to see all the subscribers.
-
+![Picture showing the main navigation of the tool](https://github.com/mariusagur/MessageExplorer/blob/master/blob/Wiki/MainNavigation.png?raw=true)
 
 # Entity panel
 The entity panel consists of a search box and a list of entities. Current version only allows for single selection. Selection change instantly changes the messages and subscribers shown.
@@ -23,4 +23,4 @@ Single selection Shows a list of messages corresponding to the current entity se
 The subscriber list shows the name of the subscribers registered for current message selection. Double clicking a message will show additional information in a pop-up window.
 
 # Export button
-Clicking this button will open an export window with all of the currently displayed subscribers. See wiki page for more information
+Clicking this button will open an export window with all of the currently displayed subscribers. See [wiki page](https://github.com/mariusagur/MessageExplorer/wiki/Export-functionality) for more information
