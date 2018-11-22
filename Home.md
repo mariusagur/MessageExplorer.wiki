@@ -4,4 +4,4 @@ Selecting an entity will display all messages/triggers, selecting a message/trig
 
 Double clicking an item in the subscriber listbox will open a small window with a json representation of the underlying object, which is handy.
 
-![How it works demonstrated in a gif](https://github.com/mariusagur/MessageExplorer/blob/master/blob/MessageExplorer.v105.gif?raw=true)
+![How it works demonstrated in a gif](https://github.com/mariusagur/MessageExplorer/blob/master/blob/MessageExplorer.gif?raw=true)
