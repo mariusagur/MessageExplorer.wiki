@@ -1,5 +1,6 @@
 # Export form
 ![Picture of the export form](https://github.com/mariusagur/MessageExplorer/blob/master/blob/Wiki/ExportForm.png?raw=true)
+
 The export form lets you copy the subscriber selection in JSON format, with configurable fields and hierarchy. By default all boxes are checked. Selection change instantly updates the output.
 
 ## Hierarchy settings
