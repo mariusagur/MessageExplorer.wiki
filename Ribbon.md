@@ -1,4 +1,5 @@
 # Ribbon content
+![Picture of the ribbon objects](https://github.com/mariusagur/MessageExplorer/blob/master/blob/Wiki/RibbonImage.png?raw=true)
 
 The ribbon contents is pretty self-explanatory, but I've provided a small description per item
 ## Close this tool
